@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <!-- PORTGATE CSS Theme Colors -->
+    <color name="portgate_navy">#0A1628</color>
+    <color name="portgate_navy2">#0F1F3D</color>
+    <color name="portgate_blue">#1A3A6E</color>
+    <color name="portgate_accent">#E8A020</color>
+    <color name="portgate_accent2">#D4901C</color>
+    <color name="portgate_light">#F4F6FA</color>
+    <color name="portgate_border">#D0D8E8</color>
+    <color name="portgate_text">#1A2540</color>
+    <color name="portgate_muted">#6B7A99</color>
+
+    <!-- UI Mapping -->
+    <color name="portgate_gold">@color/portgate_accent</color>
+    <color name="portgate_card_bg">@color/portgate_navy2</color>
+    <color name="portgate_text_primary">#F4F6FA</color>
+    <color name="portgate_text_secondary">#8892B0</color>
+    <color name="portgate_divider">#233554</color>
+    <color name="portgate_blue_accent">#4D94FF</color>
+
+    <!-- ULTRA HIGH VISIBILITY Grid -->
+    <color name="grid_line">#99FFFFFF</color> <!-- 60% White - Extremely visible -->
+    
+    <color name="scan_success">#4CAF50</color>
+    <color name="scan_failure">#F44336</color>
+</resources>

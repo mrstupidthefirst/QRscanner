@@ -1,0 +1,20 @@
+
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        // AGP 8.2.2 is correct for Gradle 8.2
+        classpath "com.android.tools.build:gradle:8.2.2"
+        // Update Kotlin to 1.9.0 for better compatibility with Gradle 8+
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:1.9.0"
+    }
+}
+
+// Do NOT put allprojects { repositories { ... } } here
+// because your settings.gradle is handling it.
+
+task clean(type: Delete) {
+    delete rootProject.buildDir
+}

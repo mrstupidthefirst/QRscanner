@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">QRScanner</string>
+    <string name="portgate_title">Scanner de Contrôle</string>
+    <string name="portgate_subtitle">Veuillez scanner le code QR pour vérification</string>
+    <string name="status_header">STATUT DU SCAN</string>
+    <string name="status_waiting">En attente de scan...</string>
+    <string name="btn_reset">RÉINITIALISER</string>
+    
+    <string name="status_verifying">VÉRIFICATION...</string>
+    <string name="status_authorized">ACCÈS AUTORISÉ</string>
+    <string name="status_denied">ACCÈS REFUSÉ</string>
+</resources>

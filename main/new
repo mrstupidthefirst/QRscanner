@@ -1,0 +1,6 @@
+@app.route('/verify_qr', methods=['POST'])
+def verify_qr():
+    data = request.get_json()
+    qr_code = data.get('qr_code')
+    # ... your logic ...
+    return jsonify({"found": True, "approved": True, "nom_prenom": "John Doe", "statut": "Approved"})

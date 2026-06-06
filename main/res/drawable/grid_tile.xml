@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="40"
+    android:viewportHeight="40">
+    <!-- Horizontal Line -->
+    <path
+        android:pathData="M0,0 L40,0"
+        android:strokeColor="@color/grid_line"
+        android:strokeWidth="1" />
+    <!-- Vertical Line -->
+    <path
+        android:pathData="M0,0 L0,40"
+        android:strokeColor="@color/grid_line"
+        android:strokeWidth="1" />
+</vector>
